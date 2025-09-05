@@ -1,0 +1,50 @@
+name: kitchen_inventory
+description: "A modern Flutter kitchen inventory app with animations, premium UI, and red & black theme."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP Requests (API calls)
+  http: ^1.2.2
+
+  # Google Fonts for premium typography
+  google_fonts: ^6.2.1
+
+  # Lottie for awesome animations
+  lottie: ^3.1.2
+
+  # Smooth animations and transitions
+  animations: ^2.0.11
+
+  # Cupertino icons for iOS-like icons
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.2
+  pdf: ^3.10.4
+  printing: ^5.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Adding animation JSON files
+  assets:
+    - assets/loading.json
+    - assets/empty.json
+    - assets/warehouse.json
+    - assets/success.json
+    - assets/edit_item_image.jpg
+    - assets/add_item_image.jpg
+    - assets/splash_screen.json
+    - assets/bar-loader.json
+    
